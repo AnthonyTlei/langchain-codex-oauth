@@ -30,10 +30,12 @@ venv/
 AGENTS.md
 PLAN.md
 README-dev.md
+SUMMARY.md
 
 # If you ever point auth storage into repo
 .langchain-codex-oauth/
 
 # Local example outputs
 examples/output/
+docs/
 
