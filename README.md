@@ -1,4 +1,4 @@
-# langchain-codex-oauth
+# langchain-codex-oauth (Legacy)
 
 Use the Codex models included with a **ChatGPT Plus/Pro** subscription inside **LangChain/LangGraph**.
 
