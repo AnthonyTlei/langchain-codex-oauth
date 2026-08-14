@@ -1,3 +1,5 @@
+
+
 # langchain-codex-oauth (Legacy)
 
 Use the Codex models included with a **ChatGPT Plus/Pro** subscription inside **LangChain/LangGraph**.
@@ -52,7 +54,8 @@ messages = [
 ]
 
 for chunk in model.stream(messages):
-    print(chunk.content, end="", flush=True)
+    if chunk.content:
+        print(chunk.content, end="", flush=True)
 ```
 
 Or run the examples (see `examples/README.md` for details):
